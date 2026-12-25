@@ -3,7 +3,8 @@
 - **Upstream Issue:** https://github.com/leanprover/lean4/issues/16889 (`P-high`)
 - **Upstream Fix:** https://github.com/leanprover/lean4/pull/16894
 - **Component:** `leanprover/lean4` (`src/Lean/Replay.lean`, `leanchecker --from-export`, `leanchecker-paranoid --from-export`)
-- **Affected Versions:** Pre-fix releases including `v4.36.0` and `nightly-2026-11-26`
+- **Affected Versions:** Reproduced on `v4.36.0` and `nightly-2026-11-26`. The fix is not in `v4.37.0` or `v4.37.1`.
+- **Fixed In:** `nightly-2026-12-01`; first release `v4.38.0-rc1` (pre-release); no stable release yet
 
 ## Summary
 

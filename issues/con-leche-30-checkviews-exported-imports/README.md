@@ -5,7 +5,8 @@
   - `con-leche`: https://github.com/leanprover/con-leche/commit/4e3540747fe6f6855fdc8569099dfa64db238c8e (Task `#648`)
   - `con-ron`: https://github.com/leanprover/con-ron/commit/7e82435f08b9017b73b3b4cecdb38a4eff177771 (Task `#206`)
 - **Component:** `leanprover/con-leche` (`ConLeche/Frontend/Olean/Module.lean`) & `leanprover/con-ron` (`crates/con-ron-core/src/frontend/olean/module.rs`)
-- **Affected Versions:** Pre-fix `con-leche` / `con-ron` (bundled in `nightly-2026-12-04`)
+- **Affected Versions:** `con-leche` before `4e35407` and `con-ron` before `7e82435`. The copies shipped with Lean are affected in every stable release that ships them (`v4.35.0` – `v4.37.1`) and in nightlies up to `nightly-2026-12-12`.
+- **Fixed In:** copies shipped with Lean from `nightly-2026-12-13`; first release `v4.38.0-rc1` (pre-release); no stable release yet
 
 ## Summary
 

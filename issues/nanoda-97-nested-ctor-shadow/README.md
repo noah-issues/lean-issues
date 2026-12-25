@@ -3,7 +3,8 @@
 - **Upstream Issue:** https://github.com/ammkrn/nanoda_lib/issues/97
 - **Upstream Fix:** https://github.com/ammkrn/nanoda_lib/pull/98
 - **Component:** `ammkrn/nanoda_lib` (`src/inductive.rs`, `src/tc.rs`)
-- **Affected Versions:** `nanoda_lib <= v0.4.33` (including `v0.4.17` bundled in Lean `v4.36.0`, `v0.4.31` in `nightly-2026-11-26`, and `v0.4.32`)
+- **Affected Versions:** Every `nanoda_lib` commit before `7aa17cf`. The crate version reads `0.4.33` both before and after the fix, so compare commits, not version numbers. Reproduced on `68d5ca9` (`0.4.6-beta`), `4183202` (`0.4.13`, with and without the FLT E1–E3 patches), `0da9f98` (`0.4.32`) and `90b9055` (`0.4.33`). Also reproduced on the `nanoda_bin` shipped with Lean `v4.36.0`, `v4.37.1` and `nightly-2026-11-26`.
+- **Fixed In:** `7aa17cf` on `nanoda_lib` master (no tagged release). No Lean toolchain ships a fixed `nanoda_bin`; `v4.38.0-rc1` and later ship none.
 
 ## Summary
 

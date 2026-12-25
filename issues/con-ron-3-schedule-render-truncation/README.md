@@ -3,7 +3,8 @@
 - **Upstream Issue:** https://github.com/leanprover/con-ron/issues/3
 - **Upstream Fix:** https://github.com/leanprover/con-ron/commit/6745c1b51f9f01ad40f9d51c4934a70332021959 (Task `#194`)
 - **Component:** `leanprover/con-ron` (`crates/con-ron/src/modular.rs`)
-- **Affected Versions:** Pre-fix `con-ron @ 88739d4` (bundled in `nightly-2026-12-01` / `nightly-2026-12-02`)
+- **Affected Versions:** `con-ron` before `6745c1b` (reproduced on `con-ron @ 88739d4`). The copies shipped with Lean are affected in every stable release that ships them (`v4.35.0` – `v4.37.1`) and in nightlies up to `nightly-2026-12-07`.
+- **Fixed In:** copies shipped with Lean from `nightly-2026-12-08`; first release `v4.38.0-rc1` (pre-release); no stable release yet
 
 ## Summary
 

@@ -3,7 +3,8 @@
 - **Upstream Issue:** https://github.com/leanprover/lean4/issues/17127
 - **Upstream Fix:** https://github.com/leanprover/lean4/pull/17134
 - **Component:** `leanprover/lean4` (`src/Lean/Compiler/LCNF/ToExpr.lean`, `Specialize.lean`)
-- **Affected Versions:** Pre-fix releases through `nightly-2026-12-09`
+- **Affected Versions:** Reproduced on `v4.33.0-rc2`, `v4.33.1`, `v4.34.0-rc2`, `v4.34.1`, `v4.36.0`, `v4.37.1` and `nightly-2026-12-09`. `v4.27.0` is not affected.
+- **Fixed In:** `nightly-2026-12-12`; first release `v4.38.0-rc1` (pre-release; `v4.38.0-rc2` tested); no stable release yet
 
 ## Summary
 

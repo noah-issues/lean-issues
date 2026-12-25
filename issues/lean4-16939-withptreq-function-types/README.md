@@ -3,7 +3,8 @@
 - **Upstream Issue:** https://github.com/leanprover/lean4/issues/16939
 - **Upstream Fix:** https://github.com/leanprover/lean4/pull/16972
 - **Component:** `leanprover/lean4` (`src/Lean/Compiler/LCNF/WithPtrEq.lean`)
-- **Affected Versions:** Pre-fix releases (`v4.27.0` – `v4.37.0-rc2`, `nightly-2026-12-02`)
+- **Affected Versions:** Reproduced on `v4.27.0`, `v4.33.0-rc2`, `v4.33.1`, `v4.34.0-rc2`, `v4.34.1`, `v4.36.0`, `v4.37.1` and `nightly-2026-12-02`.
+- **Fixed In:** `nightly-2026-12-05`; first release `v4.38.0-rc1` (pre-release; `v4.38.0-rc2` tested); no stable release yet
 
 ## Summary
 
