@@ -20,9 +20,9 @@ A curated archive of **confirmed and fixed** soundness, verification-boundary, a
 
 ## Where the Fixes Are (as of 2026-12-25)
 
-| Repo | Issue | Fix commit | Soundness | Nightly | Stable |
+| Repo | Issue | Fix commit | Soundness | Fixes in nightly version | Fixes in stable version |
 |---|---|---|---|---|---|
-| lean4 | [#16889](https://github.com/leanprover/lean4/issues/16889) | [PR #16894](https://github.com/leanprover/lean4/pull/16894) ([`ff05833`](https://github.com/leanprover/lean4/commit/ff058336d705a18a411027d673d7e71aa7c25217)) | Partial: replay accepts ill-formed inductive declarations; no `False` shown | `nightly-2026-12-01` | not yet |
+| lean4 | [#16889](https://github.com/leanprover/lean4/issues/16889) | [PR #16894](https://github.com/leanprover/lean4/pull/16894) ([`ff05833`](https://github.com/leanprover/lean4/commit/ff058336d705a18a411027d673d7e71aa7c25217)) | Partial: replay accepts ill-formed inductive declarations | `nightly-2026-12-01` | not yet |
 | lean4 | [#16939](https://github.com/leanprover/lean4/issues/16939) | [PR #16972](https://github.com/leanprover/lean4/pull/16972) ([`13d3389`](https://github.com/leanprover/lean4/commit/13d3389ac83fee816053a2353700829e1bda9281)) | Yes: `0 = 1` via `native_decide` | `nightly-2026-12-05` | not yet |
 | lean4 | [#17127](https://github.com/leanprover/lean4/issues/17127) | [PR #17134](https://github.com/leanprover/lean4/pull/17134) ([`fbfc1ab`](https://github.com/leanprover/lean4/commit/fbfc1ab2edce12e40e3b9c0957a3b3db717ef4cb)) | Yes: `0 = 1` via `native_decide` | `nightly-2026-12-12` | not yet |
 | lean4 | [#17133](https://github.com/leanprover/lean4/issues/17133) | [PR #17134](https://github.com/leanprover/lean4/pull/17134) ([`fbfc1ab`](https://github.com/leanprover/lean4/commit/fbfc1ab2edce12e40e3b9c0957a3b3db717ef4cb)) | Yes: `0 = 1` via `native_decide` | `nightly-2026-12-12` | not yet |
@@ -31,12 +31,6 @@ A curated archive of **confirmed and fixed** soundness, verification-boundary, a
 | con-leche | [#31](https://github.com/leanprover/con-leche/issues/31) | [`b9371ad`](https://github.com/leanprover/con-leche/commit/b9371ad8a3bfaf6545d542551a9e6c904abe088c); con-ron [`164e416`](https://github.com/leanprover/con-ron/commit/164e4166506011719e88ae6a48fa13e015e8109c) | Yes: zero-axiom `False` under `--verified` | `nightly-2026-12-13` | not yet |
 | con-ron | [#3](https://github.com/leanprover/con-ron/issues/3) | [`6745c1b`](https://github.com/leanprover/con-ron/commit/6745c1b51f9f01ad40f9d51c4934a70332021959) | Yes: zero-axiom `False` under `--verified` | `nightly-2026-12-08` | not yet |
 | nanoda_lib | [#97](https://github.com/ammkrn/nanoda_lib/issues/97) | [PR #98](https://github.com/ammkrn/nanoda_lib/pull/98) ([`7aa17cf`](https://github.com/ammkrn/nanoda_lib/commit/7aa17cf6d5aca6a298db935f5a317076db2d1e25)) | Yes: zero-axiom `False` accepted | not yet | not yet (nanoda_lib master only) |
-
-How to read the version columns:
-
-- **"Nightly"** is the first Lean nightly that contains the fix. For con-leche and con-ron, it is the first nightly whose bundled copy contains the fix.
-- **"Stable":** the latest stable release, `v4.37.1`, contains none of these fixes. `v4.38.0-rc1`, a pre-release, contains all of the Lean, con-leche and con-ron fixes.
-- **nanoda:** no Lean toolchain ships a fixed `nanoda_bin`. Build nanoda_lib yourself at `7aa17cf` or later.
 
 ## Running Reproductions
 
